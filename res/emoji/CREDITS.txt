@@ -1,0 +1,3 @@
+Emoji pictures: Twemoji, copyright Twitter, Inc and other contributors, licensed CC-BY 4.0
+(https://creativecommons.org/licenses/by/4.0/), taken from the emoji-datasource-twitter package (MIT).
+Used by the on-screen keyboard's emoji page. Changed only by choosing a subset of the 64 px images.

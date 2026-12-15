@@ -1,0 +1,4 @@
+res/words_*.json (used only for keyboard auto-correct): the most common words of each language, taken from the
+"wordfreq" Python package version 3.1.1 by Robyn Speer (code licence: Apache-2.0). wordfreq builds its lists from several public
+text sources; its own documentation (the project README, "Sources and supported languages") lists them and their licences.
+Only plain word lists were extracted, filtered to letters only, lower-cased, at most 6500 to 7000 words per language.

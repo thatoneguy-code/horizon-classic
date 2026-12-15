@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/release.wav-f6ed64cb82f841344ffaacf8471baea1.sample"
+
+[deps]
+
+source_file="res://res/sfx/release.wav"
+dest_files=[ "res://.import/release.wav-f6ed64cb82f841344ffaacf8471baea1.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

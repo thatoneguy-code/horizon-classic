@@ -1,0 +1,98 @@
+{
+ "format": 1,
+ "note": "OldUI-Go Store catalog. Entries may add: source_check {status: verified|tag_exists|page_listed|unchecked|broken, how, date}, size_bytes, sha256, min_sdk, abis. Add or override apps in /sdcard/OldUI-Go/store/catalog.json (same format). apk_url must be https and come from the developer; add sha256 and size_bytes to get a full integrity check.",
+ "categories": [
+  "Games",
+  "Entertainment",
+  "Media",
+  "Productivity",
+  "Utilities",
+  "Browsers",
+  "Community",
+  "Classic VR"
+ ],
+ "apps": [
+  {
+   "id": "firefox-reality",
+   "name": "Firefox Reality",
+   "category": "Browsers",
+   "developer": "Mozilla (MozillaReality)",
+   "version": "12.2",
+   "summary": "Mozilla's VR web browser. Full web engine.",
+   "description": "Firefox Reality is Mozilla's browser for VR headsets, with a real web engine (JavaScript, video). Mozilla has ended support, so it no longer gets updates. This is the oculusvr arm64 build from Mozilla's GitHub releases (version 12.2).",
+   "compat": "reported",
+   "compat_note": "The APK's manifest says Android 7.0 (API 24) or newer and arm64, so the Go's Android 7.1 and 64-bit CPU can take it.",
+   "source_url": "https://github.com/MozillaReality/FirefoxReality/releases/tag/12.2",
+   "apk_url": "https://github.com/MozillaReality/FirefoxReality/releases/download/12.2/FirefoxReality-12.2-143501448-oculusvr-arm64-release-signed.apk",
+   "size_mb": 75.96,
+   "package": "org.mozilla.vrbrowser",
+   "size_bytes": 79651901,
+   "sha256": "3fd2f7b9324b9b56a1f9fdb500dbaf73126e1a0a026488da97c0f6126d0166e8",
+   "min_sdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "source_check": {
+    "status": "verified",
+    "date": "2026-12-13",
+    "how": "The old catalog link used the tag v12.2, which does not exist (the tag is 12.2), so it never worked. With the right tag the file downloaded here (79,651,901 bytes, valid APK, manifest read). The SHA-256 was recorded from that download."
+   }
+  },
+  {
+   "id": "youtube-vr",
+   "name": "YouTube VR",
+   "category": "Entertainment",
+   "developer": "Google",
+   "version": "1.28.63",
+   "summary": "YouTube's VR app (360 and VR video, regular videos on a big screen).",
+   "description": "YouTube VR 1.28.63 (version code 12863000), the APK you supplied. It is not bundled in Horizon Classic and has no download link here: copy the file to /sdcard/OldUI-Go/store/youtube-vr.apk (or into Download), then tap Install. The file's SHA-256 is checked, Android reads its real package name, and Android's own installer asks you to confirm. Google's YouTube VR for standalone headsets expects Google services, so sign-in and some features may not work on a Go.",
+   "compat": "untested",
+   "compat_note": "The APK's manifest says Android 7.0 (API 24) or newer and arm64 only, so the Go's Android 7.1 and 64-bit CPU can take it. It asks for 12 permissions (internet, microphone, accounts, storage read, Wi-Fi state, NFC, boot, wake lock, foreground service).",
+   "package": "com.google.android.apps.youtube.vr",
+   "local_apk": true,
+   "file_names": [
+    "youtube-vr.apk",
+    "youtube-vr-1-28-63.apk"
+   ],
+   "size_mb": 24.06,
+   "size_bytes": 25226843,
+   "sha256": "facba2e325ec2a2f0db05f1ed4e638d5bdb0ea348bdb1a81a62989aee9ca0ee5",
+   "min_sdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "source_check": {
+    "status": "unchecked",
+    "date": "2026-12-14",
+    "how": "Read from the APK you supplied (manifest, size, SHA-256). No download source was checked."
+   }
+  },
+  {
+   "id": "quakegvr",
+   "name": "QuakeGVR",
+   "category": "Games",
+   "developer": "DrBeef (open-source port; source: github.com/DrBeef/QuakeGVR)",
+   "version": "1.3.4",
+   "summary": "Quake for VR headsets, with its game data inside the APK.",
+   "description": "QuakeGVR 1.3.4 (version code 13). This APK comes inside Horizon Classic, so tapping Get copies it to /sdcard/OldUI-Go/store/quakegvr.apk, checks its SHA-256 and Android reads its real package name; then Install opens Android's own installer and you confirm there. Nothing is downloaded from the internet and nothing installs silently. The engine is open source (GNU GPL v2; source at github.com/DrBeef/QuakeGVR, licence text in the QuakeGVR repository). The APK carries the game data file assets/pak0.pak (18,689,235 bytes), which is the same size as the pak0.pak in that repository's assets folder; Which Quake data that is was not checked. Its manifest has the Gear VR marker (Samsung VR mode) and asks for OpenGL ES 3.1.",
+   "compat": "untested",
+   "compat_note": "The APK's manifest says Android 5.0 (API 21) or newer and OpenGL ES 3.1, and it has both arm64-v8a and armeabi-v7a code, so the Go's Android 7.1 is new enough on paper. It asks for 5 permissions (internet, audio settings, network state, storage write, camera). Nobody has run it on a Go through this Store yet.",
+   "package": "com.drbeef.quakegvr",
+   "size_mb": 11.09,
+   "size_bytes": 11630916,
+   "sha256": "fb6f179023ba3baad5ef6e430871ce3d715c9d8c305bd199dd45a51b52332d04",
+   "min_sdk": 21,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+   ],
+   "source_check": {
+    "status": "unchecked",
+    "date": "2026-12-14",
+    "how": "Read from the APK you supplied (manifest, size, SHA-256). It is bundled instead of downloaded because no download link could be verified from here (the GitHub release page lists 3 assets but their file names could not be read). The bundled copy was hashed after wrapping and matches."
+   },
+   "added": "2026-12-14",
+   "bundled": "res://store_apps/quakegvr.res"
+  }
+ ]
+}

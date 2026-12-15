@@ -1,0 +1,4 @@
+store_apps/quakegvr.res contains the QuakeGVR 1.3.4 APK (SHA-256 fb6f179023ba3baad5ef6e430871ce3d715c9d8c305bd199dd45a51b52332d04) unchanged, so the Store can install it without a download.
+QuakeGVR is an open-source port by DrBeef, licensed under the GNU General Public License version 2 (see COPYING in the source repository).
+Source code: https://github.com/DrBeef/QuakeGVR (tag v1.3.4). The APK also contains assets/pak0.pak (18,689,235 bytes), the same size as the pak0.pak in that repository.
+It is installed only when the person taps Install and confirms in Android's own installer.

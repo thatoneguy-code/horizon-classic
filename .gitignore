@@ -1,0 +1,66 @@
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+*.tmp
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Generated / temporary files
+*.log
+*.txt
+
+# Large external dependencies and build tools
+miscs/
+
+# Android build outputs (template itself is re-installed via Godot)
+android/build/build/
+android/build/.gradle*/
+
+# Compiled APKs and binaries (APKs are too large for git — use GitHub Releases)
+bin/
+*.apk
+!dist/.gitkeep
+# Allow documenting dist/; keep APKs out of the repo (upload to Releases instead)
+dist/*.apk
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+ninja_build_log.txt
+
+# ---- ADDED FOR THE PUBLIC REPO: never publish these ----
+export_presets.cfg
+export_presets.cfg.bak
+*.keystore
+*.jks
+android/build/local.properties
+local.properties
+*.apk
+
+# ---- keep the credit / licence files (the "*.txt" rule above would hide them) ----
+!res/WORDLISTS-CREDITS.txt
+!res/emoji/CREDITS.txt
+!store_apps/QUAKEGVR-NOTICE.txt
+!environments/README.txt
+!ui/fonts/OFL-Onest.txt
+publish_release.ps1
+publish_release.sh
+export_presets.cfg.*
+docs/v50-ref/
+export_presets.cfg.*
+docs/v50-ref/

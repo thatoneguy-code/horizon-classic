@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/error.wav-fd6630d93a5aba7d219eb633b7eba227.sample"
+
+[deps]
+
+source_file="res://res/sfx/error.wav"
+dest_files=[ "res://.import/error.wav-fd6630d93a5aba7d219eb633b7eba227.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/grab.wav-9818e314a39cde542f6d692218fbe3f0.sample"
+
+[deps]
+
+source_file="res://res/sfx/grab.wav"
+dest_files=[ "res://.import/grab.wav-9818e314a39cde542f6d692218fbe3f0.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

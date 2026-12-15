@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menulab_a11y_description">Horizon Classic Menu Lab probe. Only writes a log of which window is in front and which buttons reach accessibility services. It never blocks a button and never reads screen content.</string>
+</resources>

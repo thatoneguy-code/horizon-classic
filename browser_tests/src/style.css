@@ -1,0 +1,16 @@
+body{font-family:sans-serif;margin:12px;background:#fff;color:#111}
+h1{font-size:22px;margin:0 0 4px}
+#state{font-weight:bold;margin:6px 0;padding:6px;background:#eef}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td{border:1px solid #ccc;padding:3px 6px;vertical-align:top;word-break:break-word}
+tr.pass td:nth-child(3){background:#cfc}
+tr.fail td:nth-child(3){background:#f99;font-weight:bold}
+tr.skip td:nth-child(3){background:#eee}
+tr.info td:nth-child(3){background:#def}
+.man{margin:6px 0}
+.man button,#fin{font-size:18px;padding:8px 14px}
+#pad{height:110px;border:2px dashed #66a;margin:6px 0;padding:6px;background:#f6f6ff}
+#pad:hover{background:#dfd}
+#sandbox{position:absolute;left:-9999px;top:0;width:400px}
+#manualvideo{display:none;width:320px}
+input#textbox{font-size:20px;width:90%;padding:6px}

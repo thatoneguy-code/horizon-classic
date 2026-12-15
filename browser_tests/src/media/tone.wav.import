@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/tone.wav-a047e6377fa2c8f5cd75be58b23b100f.sample"
+
+[deps]
+
+source_file="res://browser_tests/src/media/tone.wav"
+dest_files=[ "res://.import/tone.wav-a047e6377fa2c8f5cd75be58b23b100f.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

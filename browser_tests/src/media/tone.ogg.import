@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/tone.ogg-fca2028f4d0f37c6e22b42f86e1a4deb.oggstr"
+
+[deps]
+
+source_file="res://browser_tests/src/media/tone.ogg"
+dest_files=[ "res://.import/tone.ogg-fca2028f4d0f37c6e22b42f86e1a4deb.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

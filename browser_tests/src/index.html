@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Horizon Classic browser tests</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<h1>Horizon Classic browser test suite</h1>
+<div id="state">Starting ...</div>
+<div>This page is served by the launcher itself (http://127.0.0.1). It reports to the launcher, which saves a report file. Results from a PC are NOT results from the Go.</div>
+<h3>Things to try by hand</h3>
+<div id="manual"></div>
+<video id="manualvideo" controls playsinline src="/media/h264.mp4"></video>
+<h3>Pointer, wheel and keyboard</h3>
+<div id="pad">Move the pointer over this box, click it, and scroll the wheel / trackpad on it. Then type in the box below with the launcher keyboard.<div id="padout"></div></div>
+<input id="textbox" type="text" placeholder="Tap here: the launcher keyboard should open">
+<p><button id="fin" onclick="finishReport()">Finish: save the report</button></p>
+<h3>Results</h3>
+<table><thead><tr><td>Group</td><td>Test</td><td>Result</td><td>Detail</td></tr></thead><tbody id="rows"></tbody></table>
+<div id="sandbox"></div>
+<script src="/runner.js"></script>
+<script src="/tests_js.js"></script>
+<script src="/tests_css.js"></script>
+<script src="/tests_html5.js"></script>
+<script src="/tests_media.js"></script>
+<script src="/tests_webgl.js"></script>
+<script src="/tests_nav.js"></script>
+<script>setupInput();window.addEventListener('load',function(){setTimeout(runAll,300);});</script>
+</body></html>

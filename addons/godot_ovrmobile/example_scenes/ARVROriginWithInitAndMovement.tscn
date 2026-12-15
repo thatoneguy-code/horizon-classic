@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://addons/godot_ovrmobile/example_scenes/touch_controller.dae" type="PackedScene" id=1]
+[ext_resource path="res://addons/godot_ovrmobile/example_scenes/ARVROriginWithInitAndMovement.gd" type="Script" id=3]
+
+[node name="ARVROriginWithInitAndMovement" type="ARVROrigin"]
+script = ExtResource( 3 )
+
+[node name="ARVRCamera" type="ARVRCamera" parent="."]
+
+[node name="JoystickController" type="ARVRController" parent="."]
+transform = Transform( 0.906308, 0, -0.422618, 0, 1, 0, 0.422618, 0, 0.906308, 0, 0, 0 )
+controller_id = 2
+
+[node name="joystick-controller" parent="JoystickController" instance=ExtResource( 1 )]
+transform = Transform( 1, 0, -8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, 0 )
+[connection signal="button_pressed" from="JoystickController" to="." method="_on_RightTouchController_button_pressed"]
+[connection signal="button_release" from="JoystickController" to="." method="_on_RightTouchController_button_release"]
